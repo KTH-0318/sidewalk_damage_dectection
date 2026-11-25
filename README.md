@@ -9,6 +9,8 @@ Roboflow로 **1,018장 직접 라벨링**(Train 698 / Valid 215 / Test 105) 후 
 **발표 자료 · 시연 영상 → [Google Drive](https://drive.google.com/drive/folders/18Q989NgC7MC1TtWgY-En8Ts0YNXXyKEJ)**
 
 ## 클래스
+처음에는 정상·비정상 2클래스로 라벨링했지만, 비정상의 범위가 너무 넓어 같은 사진에서도 판단이 흔들려 손상 모양 기준의 4클래스로 다시 나눴습니다.
+
 | 클래스 | 정의 |
 |---|---|
 | pothole | 보도블록 중 파진 부위 |
